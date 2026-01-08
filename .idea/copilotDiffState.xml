@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="$PROJECT_DIR$/src/test/java/pages/TestRidePage.java">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/src/test/java/pages/TestRidePage.java" />
+              <option name="updatedContent" value="package pages;&#10;&#10;import com.microsoft.playwright.Page;&#10;&#10;public class TestRidePage {&#10;    private final Page page;&#10;&#10;    public TestRidePage(Page page) {&#10;        this.page = page;&#10;    }&#10;&#10;    public void navigateToTestRide() {&#10;        page.navigate(&quot;https://www.tvsmotor.com/electric-scooters/tvs-iqube&quot;);&#10;        page.click(&quot;text=Test Ride&quot;);&#10;    }&#10;&#10;    public void fillTestRideForm(String name, String mobile, String city) {&#10;        page.fill(&quot;input[name='name']&quot;, name);&#10;        page.fill(&quot;input[name='mobile']&quot;, mobile);&#10;        page.fill(&quot;input[name='city']&quot;, city);&#10;        // Add other fields as required&#10;    }&#10;&#10;    public void submitForm() {&#10;        page.click(&quot;button[type='submit']&quot;);&#10;    }&#10;&#10;    public boolean isSuccessMessageVisible() {&#10;        return page.isVisible(&quot;text=Thank you for booking a test ride&quot;);&#10;    }&#10;}&#10;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/src/test/resources/config.properties">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/src/test/resources/config.properties" />
+              <option name="updatedContent" value="# Browser and environment configuration&#10;browser=chromium&#10;url=https://www.tvsmotor.com/electric-scooters/tvs-iqube&#10;headless=true&#10;username=&#10;password=&#10;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/src/test/resources/log4j.properties">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/src/test/resources/log4j.properties" />
+              <option name="updatedContent" value="# Set root logger level to INFO and its only appender to A1.&#10;log4j.rootLogger=INFO, A1&#10;&#10;# A1 is set to be a ConsoleAppender.&#10;log4j.appender.A1=org.apache.log4j.ConsoleAppender&#10;log4j.appender.A1.layout=org.apache.log4j.PatternLayout&#10;log4j.appender.A1.layout.ConversionPattern=%d{yyyy-MM-dd HH:mm:ss} %-5p %c{1}:%L - %m%n&#10;&#10;# File appender for logs directory&#10;log4j.appender.FILE=org.apache.log4j.FileAppender&#10;log4j.appender.FILE.File=logs/automation.log&#10;log4j.appender.FILE.Append=true&#10;log4j.appender.FILE.layout=org.apache.log4j.PatternLayout&#10;log4j.appender.FILE.layout.ConversionPattern=%d{yyyy-MM-dd HH:mm:ss} %-5p %c{1}:%L - %m%n&#10;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
